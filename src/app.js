@@ -50,7 +50,7 @@ app.post("/login", validateLogin, async (req, res) => {
 
     const isPwdCorrect = await bcrypt.compare(password, user.password);
     if (isPwdCorrect) {
-      res.cookie("token", "sdjkdjkbKJHJKHdkbskjbjkbdjkbd1000");
+      res.cookie("token", "sdjkdjkbKJHJKHdkbskjbjkbdjkbd100023333");
       res.status(200).send({ message: "Logged in successfully", user });
     } else {
       throw new Error("Credential not correct");
